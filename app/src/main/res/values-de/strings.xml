@@ -11,10 +11,10 @@
     <string name="permission_required_desc">Einmalig per Computer mit USB-Debugging erteilen:</string>
     <string name="copy_adb_command">ADB-Befehl kopieren</string>
     <string name="toast_copied">Kopiert</string>
-    <string name="footer_hint">Hinweis: Ob ColorOS die Einstellung auswertet, hängt von der Systemversion ab. Falls nichts passiert, hilft evtl. ein Neustart.</string>
+    <string name="footer_hint">Hinweis: Ob ColorOS die Einstellung übernimmt, hängt von der Systemversion ab. Falls nichts passiert, hilft evtl. ein Neustart.</string>
     <string name="about_app">Über die App</string>
     <string name="ai_usage_title">KI-Nutzung</string>
-    <string name="ai_usage_text">EasyApps ist ein Vibe-Coding-Projekt und wurde mit Hilfe von KI erstellt.</string>
+    <string name="ai_usage_text">EasyApps ist ein Vibe-Coding-Projekt und wurde mithilfe von KI erstellt.</string>
     <string name="version_format">Version %1$s</string>
     <string name="schedule_title">Zeitplan</string>
     <string name="schedule_enable">Zeitplan aktivieren</string>
@@ -35,4 +35,5 @@
     <string name="open_app_info">App-Info öffnen</string>
     <string name="schedule_notification_active">Zeitplan aktiv</string>
     <string name="close">Schließen</string>
+    <string name="easter_egg_thanks">Vielen Dank für die Verwendung dieser App!</string>
 </resources>

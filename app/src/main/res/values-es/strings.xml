@@ -35,4 +35,5 @@
     <string name="open_app_info">Abrir información de la app</string>
     <string name="schedule_notification_active">Horario activo</string>
     <string name="close">Cerrar</string>
+    <string name="easter_egg_thanks">¡Gracias por usar esta aplicación!</string>
 </resources>

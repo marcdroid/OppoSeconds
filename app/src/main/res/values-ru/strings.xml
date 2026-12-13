@@ -35,4 +35,5 @@
     <string name="open_app_info">О приложении (настройки)</string>
     <string name="schedule_notification_active">Расписание активно</string>
     <string name="close">Закрыть</string>
+    <string name="easter_egg_thanks">Спасибо за использование этого приложения!</string>
 </resources>

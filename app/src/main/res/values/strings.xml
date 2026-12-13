@@ -35,4 +35,7 @@
     <string name="open_app_info">Open App Info</string>
     <string name="schedule_notification_active">Timeframe schedule active</string>
     <string name="close">Close</string>
+    <string name="link_github" translatable="false">GitHub</string>
+    <string name="link_material3" translatable="false">Material 3</string>
+    <string name="easter_egg_thanks">Thank you for using this app!</string>
 </resources>
