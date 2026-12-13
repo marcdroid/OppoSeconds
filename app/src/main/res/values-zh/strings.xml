@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oppo 状态栏秒数</string>
+    <string name="title_main">Oppo 状态栏显示秒数</string>
+    <string name="subtitle_main">在状态栏时钟中永久显示秒数。</string>
+    <string name="label_show_seconds">显示秒数</string>
+    <string name="status_on">开启</string>
+    <string name="status_off">关闭</string>
+    <string name="status_permission_missing">缺少权限</string>
+    <string name="permission_required_title">需要权限</string>
+    <string name="permission_required_desc">通过连接电脑并启用USB调试进行一次性授权：</string>
+    <string name="copy_adb_command">复制 ADB 命令</string>
+    <string name="toast_copied">已复制</string>
+    <string name="footer_hint">注意：ColorOS 是否应用此设置取决于系统版本。如果没有任何变化，重启可能会有帮助。</string>
+    <string name="about_app">关于应用</string>
+    <string name="ai_usage_title">AI 使用</string>
+    <string name="ai_usage_text">EasyApps 是一个 vibe coding 项目，在 AI 的帮助下制作。</string>
+    <string name="version_format">版本 %1$s</string>
+    <string name="schedule_title">时间表</string>
+    <string name="schedule_enable">启用时间表</string>
+    <string name="schedule_start_time">开始时间</string>
+    <string name="schedule_end_time">结束时间</string>
+    <string name="schedule_save">保存时间表</string>
+    <string name="schedule_saved">时间表已保存</string>
+    <string name="exact_alarm_permission_title">精确闹钟权限</string>
+    <string name="exact_alarm_permission_desc">请允许“闹钟和提醒”，以便时间表在所选的准确时间开始和结束。</string>
+    <string name="exact_alarm_grant">允许</string>
+    <string name="exact_alarm_continue">仍然保存</string>
+    <string name="app_description_title">应用说明</string>
+    <string name="app_description_text">在 Oppo / ColorOS 状态栏时钟中显示秒数。\n• 随时开启或关闭秒数显示\n• 支持自定义开始与结束时间的自动时间表</string>
+    <string name="permissions_title">权限</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – 切换系统时钟秒数设置（通过 ADB 一次性授权）\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – 通过状态通知在后台保持时间表运行\n• SCHEDULE_EXACT_ALARM – 开始与结束时间的备用触发器\n• RECEIVE_BOOT_COMPLETED – 设备重启后自动恢复已启用的时间表</string>
+    <string name="boot_settings_title">重启后自动运行</string>
+    <string name="boot_settings_desc">为确保在重启 Oppo 设备后时间表仍可正常运行，请在“应用信息”设置中开启“自启动”以及“允许后台活动 / 无限制”。</string>
+    <string name="open_app_info">打开应用信息</string>
+    <string name="schedule_notification_active">时间表运行中</string>
+    <string name="close">关闭</string>
+</resources>

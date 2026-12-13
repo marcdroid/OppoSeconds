@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sekunden in der Statusleiste für Oppo</string>
+    <string name="title_main">Sekunden in der Statusleiste für Oppo</string>
+    <string name="subtitle_main">Zeigt die Sekunden in der Uhr oben dauerhaft an.</string>
+    <string name="label_show_seconds">Sekunden anzeigen</string>
+    <string name="status_on">Ein</string>
+    <string name="status_off">Aus</string>
+    <string name="status_permission_missing">Berechtigung fehlt</string>
+    <string name="permission_required_title">Berechtigung erforderlich</string>
+    <string name="permission_required_desc">Einmalig per Computer mit USB-Debugging erteilen:</string>
+    <string name="copy_adb_command">ADB-Befehl kopieren</string>
+    <string name="toast_copied">Kopiert</string>
+    <string name="footer_hint">Hinweis: Ob ColorOS die Einstellung auswertet, hängt von der Systemversion ab. Falls nichts passiert, hilft evtl. ein Neustart.</string>
+    <string name="about_app">Über die App</string>
+    <string name="ai_usage_title">KI-Nutzung</string>
+    <string name="ai_usage_text">EasyApps ist ein Vibe-Coding-Projekt und wurde mit Hilfe von KI erstellt.</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="schedule_title">Zeitplan</string>
+    <string name="schedule_enable">Zeitplan aktivieren</string>
+    <string name="schedule_start_time">Startzeit</string>
+    <string name="schedule_end_time">Endzeit</string>
+    <string name="schedule_save">Zeitplan speichern</string>
+    <string name="schedule_saved">Zeitplan gespeichert</string>
+    <string name="exact_alarm_permission_title">Berechtigung für genaue Alarme</string>
+    <string name="exact_alarm_permission_desc">Erlaube „Wecker &amp; Erinnerungen“, damit der Zeitplan genau zur gewählten Zeit startet und endet.</string>
+    <string name="exact_alarm_grant">Erlauben</string>
+    <string name="exact_alarm_continue">Trotzdem speichern</string>
+    <string name="app_description_title">App-Beschreibung</string>
+    <string name="app_description_text">Zeigt Sekunden in der Statusleisten-Uhr von Oppo / ColorOS an.\n• Sekunden jederzeit ein- oder ausschalten\n• Automatischer Zeitplan mit eigener Start- und Endzeit</string>
+    <string name="permissions_title">Berechtigungen</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – Schaltet die Sekundenanzeige in den Systemeinstellungen um (einmalig per ADB)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – Hält den Zeitplan im Hintergrund mit einer Status-Benachrichtigung aktiv\n• SCHEDULE_EXACT_ALARM – Zusätzlicher Weck-Trigger für Start- und Endzeiten\n• RECEIVE_BOOT_COMPLETED – Startet den aktiven Zeitplan nach einem Neustart automatisch wieder</string>
+    <string name="boot_settings_title">Nach Neustart ausführen</string>
+    <string name="boot_settings_desc">Damit der Zeitplan nach einem Neustart deines Oppo-Geräts funktioniert, aktiviere in den App-Info-Einstellungen „Auto-Start“ sowie „Hintergrundaktivität zulassen“ / „Uneingeschränkter Akku“.</string>
+    <string name="open_app_info">App-Info öffnen</string>
+    <string name="schedule_notification_active">Zeitplan aktiv</string>
+    <string name="close">Schließen</string>
+</resources>

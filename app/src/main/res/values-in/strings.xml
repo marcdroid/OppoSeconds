@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Detik Bilah Status untuk Oppo</string>
+    <string name="title_main">Detik Bilah Status untuk Oppo</string>
+    <string name="subtitle_main">Menampilkan detik secara permanen di jam bilah status.</string>
+    <string name="label_show_seconds">Tampilkan detik</string>
+    <string name="status_on">Aktif</string>
+    <string name="status_off">Nonaktif</string>
+    <string name="status_permission_missing">Izin tidak ada</string>
+    <string name="permission_required_title">Izin diperlukan</string>
+    <string name="permission_required_desc">Berikan sekali melalui komputer dengan USB debugging:</string>
+    <string name="copy_adb_command">Salin perintah ADB</string>
+    <string name="toast_copied">Disalin</string>
+    <string name="footer_hint">Catatan: Apakah ColorOS menerapkan pengaturan ini bergantung pada versi sistem. Jika tidak ada yang terjadi, memulai ulang mungkin membantu.</string>
+    <string name="about_app">Tentang Aplikasi</string>
+    <string name="ai_usage_title">Penggunaan AI</string>
+    <string name="ai_usage_text">EasyApps adalah proyek vibe coding yang dibuat dengan bantuan AI.</string>
+    <string name="version_format">Versi %1$s</string>
+    <string name="schedule_title">Jadwal</string>
+    <string name="schedule_enable">Aktifkan Jadwal</string>
+    <string name="schedule_start_time">Waktu Mulai</string>
+    <string name="schedule_end_time">Waktu Selesai</string>
+    <string name="schedule_save">Simpan Jadwal</string>
+    <string name="schedule_saved">Jadwal disimpan</string>
+    <string name="exact_alarm_permission_title">Izin alarm tepat</string>
+    <string name="exact_alarm_permission_desc">Izinkan Alarm &amp; pengingat agar jadwal dimulai dan diakhiri tepat pada waktu yang dipilih.</string>
+    <string name="exact_alarm_grant">Izinkan</string>
+    <string name="exact_alarm_continue">Tetap simpan</string>
+    <string name="app_description_title">Deskripsi aplikasi</string>
+    <string name="app_description_text">Menampilkan detik pada jam bilah status Oppo / ColorOS.\n• Aktifkan atau nonaktifkan detik kapan saja\n• Jadwal otomatis dengan waktu mulai dan selesai pilihan</string>
+    <string name="permissions_title">Izin</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – Mengubah pengaturan detik jam sistem (diberikan sekali melalui ADB)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – Menjaga jadwal tetap aktif di latar belakang dengan notifikasi status\n• SCHEDULE_EXACT_ALARM – Pemicu cadangan untuk waktu mulai dan selesai\n• RECEIVE_BOOT_COMPLETED – Memulihkan jadwal aktif secara otomatis setelah perangkat dimulai ulang</string>
+    <string name="boot_settings_title">Jalankan setelah mulai ulang</string>
+    <string name="boot_settings_desc">Agar jadwal berjalan setelah perangkat Oppo dimulai ulang, aktifkan Mulai otomatis dan Izinkan aktivitas latar belakang / Baterai tidak dibatasi di pengaturan Info aplikasi.</string>
+    <string name="open_app_info">Buka Info Aplikasi</string>
+    <string name="schedule_notification_active">Jadwal aktif</string>
+    <string name="close">Tutup</string>
+</resources>

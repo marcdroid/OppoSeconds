@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secondes dans la barre d\'état pour Oppo</string>
+    <string name="title_main">Secondes dans la barre d\'état pour Oppo</string>
+    <string name="subtitle_main">Affiche en permanence les secondes dans l\'horloge de la barre d\'état.</string>
+    <string name="label_show_seconds">Afficher les secondes</string>
+    <string name="status_on">Activé</string>
+    <string name="status_off">Désactivé</string>
+    <string name="status_permission_missing">Permission manquante</string>
+    <string name="permission_required_title">Permission requise</string>
+    <string name="permission_required_desc">Accorder une fois via un ordinateur avec le débogage USB :</string>
+    <string name="copy_adb_command">Copier la commande ADB</string>
+    <string name="toast_copied">Copié</string>
+    <string name="footer_hint">Remarque : L\'application de ce paramètre par ColorOS dépend de la version du système. Si rien ne se passe, un redémarrage peut aider.</string>
+    <string name="about_app">À propos</string>
+    <string name="ai_usage_title">Utilisation de l\'IA</string>
+    <string name="ai_usage_text">EasyApps est un projet de vibe coding réalisé avec l\'aide de l\'IA.</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="schedule_title">Horaire</string>
+    <string name="schedule_enable">Activer l\'horaire</string>
+    <string name="schedule_start_time">Heure de début</string>
+    <string name="schedule_end_time">Heure de fin</string>
+    <string name="schedule_save">Enregistrer l\'horaire</string>
+    <string name="schedule_saved">Horaire enregistré</string>
+    <string name="exact_alarm_permission_title">Autorisation d\'alarmes exactes</string>
+    <string name="exact_alarm_permission_desc">Autorisez « Alarmes et rappels » pour que l\'horaire démarre et s\'arrête à l\'heure exacte.</string>
+    <string name="exact_alarm_grant">Autoriser</string>
+    <string name="exact_alarm_continue">Enregistrer quand même</string>
+    <string name="app_description_title">Description de l\'app</string>
+    <string name="app_description_text">Affiche les secondes dans l\'horloge de la barre d\'état sur Oppo / ColorOS.\n• Activer ou désactiver les secondes à tout moment\n• Horaire automatique avec heures de début et de fin personnalisées</string>
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – Modifie le paramètre système des secondes (accordé une fois via ADB)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – Maintient l\'horaire actif en arrière-plan avec une notification d\'état\n• SCHEDULE_EXACT_ALARM – Déclencheur de secours pour les heures de début et de fin\n• RECEIVE_BOOT_COMPLETED – Restaure automatiquement votre horaire actif après un redémarrage</string>
+    <string name="boot_settings_title">Exécuter après redémarrage</string>
+    <string name="boot_settings_desc">Pour que l\'horaire fonctionne après le redémarrage de votre appareil Oppo, activez Démarrage automatique et Autoriser l\'activité en arrière-plan / Batterie sans restriction dans les infos de l\'application.</string>
+    <string name="open_app_info">Ouvrir les infos de l\'app</string>
+    <string name="schedule_notification_active">Horaire actif</string>
+    <string name="close">Fermer</string>
+</resources>

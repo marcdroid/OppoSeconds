@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oppo용 상태 표시줄 초 표시</string>
+    <string name="title_main">Oppo용 상태 표시줄 초 표시</string>
+    <string name="subtitle_main">상태 표시줄 시계에 초를 영구적으로 표시합니다.</string>
+    <string name="label_show_seconds">초 표시</string>
+    <string name="status_on">켜짐</string>
+    <string name="status_off">꺼짐</string>
+    <string name="status_permission_missing">권한 없음</string>
+    <string name="permission_required_title">권한 필요</string>
+    <string name="permission_required_desc">USB 디버깅이 연결된 컴퓨터를 통해 한 번 부여하세요:</string>
+    <string name="copy_adb_command">ADB 명령어 복사</string>
+    <string name="toast_copied">복사됨</string>
+    <string name="footer_hint">참고: ColorOS가 이 설정을 적용하는지는 시스템 버전에 따라 다릅니다. 변화가 없으면 재부팅이 도움이 될 수 있습니다.</string>
+    <string name="about_app">앱 정보</string>
+    <string name="ai_usage_title">AI 사용</string>
+    <string name="ai_usage_text">EasyApps는 AI의 도움으로 제작된 vibe coding 프로젝트입니다.</string>
+    <string name="version_format">버전 %1$s</string>
+    <string name="schedule_title">시간표</string>
+    <string name="schedule_enable">예약 활성화</string>
+    <string name="schedule_start_time">시작 시간</string>
+    <string name="schedule_end_time">종료 시간</string>
+    <string name="schedule_save">예약 저장</string>
+    <string name="schedule_saved">예약이 저장되었습니다</string>
+    <string name="exact_alarm_permission_title">정확한 알람 권한</string>
+    <string name="exact_alarm_permission_desc">선택한 시간에 정확히 시작하고 종료하려면 알람 및 리마인더를 허용하세요.</string>
+    <string name="exact_alarm_grant">허용</string>
+    <string name="exact_alarm_continue">그대로 저장</string>
+    <string name="app_description_title">앱 설명</string>
+    <string name="app_description_text">Oppo / ColorOS 상태 표시줄 시계에 초를 표시합니다.\n• 언제든지 초 표시 켜기/끄기 전환\n• 시작 및 종료 시간을 설정하는 자동 예약 기능</string>
+    <string name="permissions_title">권한</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – 시스템 시계 초 설정 전환 (ADB로 한 번 부여)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – 상태 알림과 함께 백그라운드에서 예약 유지\n• SCHEDULE_EXACT_ALARM – 시작 및 종료 시간 보조 트리거\n• RECEIVE_BOOT_COMPLETED – 기기 재부팅 후 활성 예약 자동 복원</string>
+    <string name="boot_settings_title">재부팅 후 실행</string>
+    <string name="boot_settings_desc">Oppo 기기를 재부팅한 후에도 예약이 작동하려면 앱 정보 설정에서 자동 실행 및 백그라운드 활동 허용 / 배터리 제한 없음을 사용 설정하세요.</string>
+    <string name="open_app_info">앱 정보 열기</string>
+    <string name="schedule_notification_active">예약 활성화됨</string>
+    <string name="close">닫기</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oppo用 ステータスバー秒表示</string>
+    <string name="title_main">Oppo用 ステータスバー秒表示</string>
+    <string name="subtitle_main">ステータスバーの時計に秒を常時表示します。</string>
+    <string name="label_show_seconds">秒を表示</string>
+    <string name="status_on">オン</string>
+    <string name="status_off">オフ</string>
+    <string name="status_permission_missing">権限がありません</string>
+    <string name="permission_required_title">権限が必要です</string>
+    <string name="permission_required_desc">PCとUSBデバッグを使用して一度だけ許可してください：</string>
+    <string name="copy_adb_command">ADBコマンドをコピー</string>
+    <string name="toast_copied">コピーしました</string>
+    <string name="footer_hint">注意：ColorOSがこの設定を適用するかどうかはシステムバージョンに依存します。何も変わらない場合は、再起動してみてください。</string>
+    <string name="about_app">アプリについて</string>
+    <string name="ai_usage_title">AIの使用</string>
+    <string name="ai_usage_text">EasyAppsはAIの支援を受けて制作されたvibe codingプロジェクトです。</string>
+    <string name="version_format">バージョン %1$s</string>
+    <string name="schedule_title">スケジュール</string>
+    <string name="schedule_enable">スケジュールを有効にする</string>
+    <string name="schedule_start_time">開始時間</string>
+    <string name="schedule_end_time">終了時間</string>
+    <string name="schedule_save">スケジュールを保存</string>
+    <string name="schedule_saved">スケジュールを保存しました</string>
+    <string name="exact_alarm_permission_title">正確なアラームの権限</string>
+    <string name="exact_alarm_permission_desc">選択した時刻どおりに開始・終了するには、「アラームとリマインダー」を許可してください。</string>
+    <string name="exact_alarm_grant">許可</string>
+    <string name="exact_alarm_continue">そのまま保存</string>
+    <string name="app_description_title">アプリの説明</string>
+    <string name="app_description_text">Oppo / ColorOS のステータスバー時計に秒を表示します。\n• いつでも秒表示をオン・オフ切り替え\n• 開始・終了時刻を指定できる自動スケジュール機能</string>
+    <string name="permissions_title">権限</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – システムの秒表示設定を切り替えます（ADBで一度許可）\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – ステータス通知を表示しながらバックグラウンドでスケジュールを実行します\n• SCHEDULE_EXACT_ALARM – 開始・終了時刻の補助トリガーとして使用します\n• RECEIVE_BOOT_COMPLETED – 端末の再起動後に有効なスケジュールを自動で復元します</string>
+    <string name="boot_settings_title">再起動後の自動実行</string>
+    <string name="boot_settings_desc">Oppo端末の再起動後もスケジュールを動作させるには、アプリ情報の設定で「自動起動」と「バックグラウンドアクティビティを許可 / 制限なし」を有効にしてください。</string>
+    <string name="open_app_info">アプリ情報を開く</string>
+    <string name="schedule_notification_active">スケジュール実行中</string>
+    <string name="close">閉じる</string>
+</resources>

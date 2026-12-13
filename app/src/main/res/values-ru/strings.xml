@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Секунды в строке состояния для Oppo</string>
+    <string name="title_main">Секунды в строке состояния для Oppo</string>
+    <string name="subtitle_main">Постоянно отображает секунды в часах строки состояния.</string>
+    <string name="label_show_seconds">Показывать секунды</string>
+    <string name="status_on">Вкл</string>
+    <string name="status_off">Выкл</string>
+    <string name="status_permission_missing">Нет разрешения</string>
+    <string name="permission_required_title">Требуется разрешение</string>
+    <string name="permission_required_desc">Предоставьте один раз через компьютер с включенной отладкой по USB:</string>
+    <string name="copy_adb_command">Копировать ADB команду</string>
+    <string name="toast_copied">Скопировано</string>
+    <string name="footer_hint">Примечание: Применение этой настройки ColorOS зависит от версии системы. Если ничего не происходит, может помочь перезагрузка.</string>
+    <string name="about_app">О приложении</string>
+    <string name="ai_usage_title">Использование ИИ</string>
+    <string name="ai_usage_text">EasyApps — это проект vibe coding, созданный с помощью ИИ.</string>
+    <string name="version_format">Версия %1$s</string>
+    <string name="schedule_title">Расписание</string>
+    <string name="schedule_enable">Включить расписание</string>
+    <string name="schedule_start_time">Время начала</string>
+    <string name="schedule_end_time">Время окончания</string>
+    <string name="schedule_save">Сохранить расписание</string>
+    <string name="schedule_saved">Расписание сохранено</string>
+    <string name="exact_alarm_permission_title">Разрешение на точные будильники</string>
+    <string name="exact_alarm_permission_desc">Разрешите «Будильники и напоминания», чтобы расписание срабатывало точно в выбранное время.</string>
+    <string name="exact_alarm_grant">Разрешить</string>
+    <string name="exact_alarm_continue">Всё равно сохранить</string>
+    <string name="app_description_title">Описание приложения</string>
+    <string name="app_description_text">Отображает секунды в часах строки состояния Oppo / ColorOS.\n• Переключение показа секунд в любое время\n• Автоматическое расписание с заданным временем начала и окончания</string>
+    <string name="permissions_title">Разрешения</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – Переключает системную настройку секунд часов (выдаётся один раз через ADB)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – Поддерживает работу расписания в фоне с уведомлением о статусе\n• SCHEDULE_EXACT_ALARM – Резервный триггер для времени начала и окончания\n• RECEIVE_BOOT_COMPLETED – Автоматически восстанавливает активное расписание после перезагрузки</string>
+    <string name="boot_settings_title">Работа после перезагрузки</string>
+    <string name="boot_settings_desc">Чтобы расписание работало после перезагрузки устройства Oppo, включите «Автозапуск» и «Разрешить фоновую работу / Без ограничений» в настройках о приложении.</string>
+    <string name="open_app_info">О приложении (настройки)</string>
+    <string name="schedule_notification_active">Расписание активно</string>
+    <string name="close">Закрыть</string>
+</resources>

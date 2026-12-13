@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Seconds in Status Bar for Oppo</string>
+    <string name="title_main">Seconds in Status Bar for Oppo</string>
+    <string name="subtitle_main">Permanently shows seconds in the status bar clock.</string>
+    <string name="label_show_seconds">Show seconds</string>
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="status_permission_missing">Permission missing</string>
+    <string name="permission_required_title">Permission required</string>
+    <string name="permission_required_desc">Grant once via computer with USB debugging:</string>
+    <string name="copy_adb_command">Copy ADB command</string>
+    <string name="toast_copied">Copied</string>
+    <string name="footer_hint">Note: Whether ColorOS applies this setting depends on the system version. If nothing happens, a reboot may help.</string>
+    <string name="about_app">About App</string>
+    <string name="ai_usage_title">AI Usage</string>
+    <string name="ai_usage_text">EasyApps is a vibe coding project and is made with the help of AI.</string>
+    <string name="version_format">Version %1$s</string>
+    <string name="schedule_title">Timeframe Schedule</string>
+    <string name="schedule_enable">Enable Schedule</string>
+    <string name="schedule_start_time">Start Time</string>
+    <string name="schedule_end_time">End Time</string>
+    <string name="schedule_save">Save Schedule</string>
+    <string name="schedule_saved">Schedule saved</string>
+    <string name="exact_alarm_permission_title">Exact alarm permission</string>
+    <string name="exact_alarm_permission_desc">Allow Alarms &amp; reminders so the schedule starts and ends at the exact selected time.</string>
+    <string name="exact_alarm_grant">Allow</string>
+    <string name="exact_alarm_continue">Save anyway</string>
+    <string name="app_description_title">App description</string>
+    <string name="app_description_text">Displays seconds in the Oppo / ColorOS status bar clock.\n• Toggle seconds on or off anytime\n• Automatic timeframe schedule with custom start and end times</string>
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_list_text">• WRITE_SECURE_SETTINGS – Toggles the system clock seconds setting (granted once via ADB)\n• FOREGROUND_SERVICE / POST_NOTIFICATIONS – Keeps the timeframe schedule active in the background with a status notification\n• SCHEDULE_EXACT_ALARM – Backup wakeup trigger for scheduled start and end times\n• RECEIVE_BOOT_COMPLETED – Restores your active schedule automatically after a device reboot</string>
+    <string name="boot_settings_title">Run after device restart</string>
+    <string name="boot_settings_desc">To make the schedule work after restarting your Oppo device, enable Auto-launch and Allow background activity / Unrestricted battery in App Info settings.</string>
+    <string name="open_app_info">Open App Info</string>
+    <string name="schedule_notification_active">Timeframe schedule active</string>
+    <string name="close">Close</string>
+</resources>
